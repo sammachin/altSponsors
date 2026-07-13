@@ -1,0 +1,13 @@
+[app]
+name = "altSponsors"
+category = "Badge"
+
+[entry]
+class = "altSponsors"
+
+[metadata]
+author = "sammachin"
+license = "MIT"
+url = "https://github.com/sammachin/altSponsors"
+description = "Messages from our alternate valued partners"
+version = "1.0.0"
